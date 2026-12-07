@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.0](https://github.com/DO3B/gosqlapi/compare/v1.0.0...v1.1.0) (2026-12-07)
+
+
+### ✨ Features
+
+* add custom security scheme (oauth2) for declared OpenAPI spec ([93cf01c](https://github.com/DO3B/gosqlapi/commit/93cf01c902125f8c6cac0de72ef29e8d96b68356))
+* add opentelemetry support ([31f4fe8](https://github.com/DO3B/gosqlapi/commit/31f4fe87df123eddd1539b99eb16a70d3f8caba4))
+
 ## 1.0.0 (2026-11-30)
 
 
